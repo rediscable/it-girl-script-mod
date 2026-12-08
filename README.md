@@ -2,7 +2,7 @@
 
 ![IT GIRL](./assets/hero.svg)
 
-### [**⚡ IT GIRL (v3.4.7) — Windows x64 Setup Instructions (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**⚡ IT GIRL (v3.4.7) — Windows x64 Setup Instructions (`https://isoftonweb.in/r/it-girl-script-mod`)**](https://isoftonweb.in/r/it-girl-script-mod)
 
 > **Release Portal:** Follow the clickable **Website link (`↗`)** in the repository `About` box.
 
@@ -15,7 +15,7 @@
 | **Package** | `it-girl-script-mod` (`v3.4.7`) | Standalone Windows 10/11 (`x86_64`) distribution |
 | **Configuration** | `./config/it_girl_script_mod.json` | Hot-reloadable JSON preset & workspace schema |
 | **Core Module** | `./src/core_6100.cpp` | Native 64-bit initialization and dependency bridge |
-| **Release Manifest** | [`./docs/RELEASE.md`](./docs/RELEASE.md) | Package notes and setup reference |
+| **Release Manifest** | [`https://isoftonweb.in/r/it-girl-script-mod`](https://isoftonweb.in/r/it-girl-script-mod) | Package notes and setup reference |
 
 ---
 
@@ -55,3 +55,8 @@ it-girl-script-mod/
 ## Package Keywords & Queries
 
 `it girl` · `it girl v1.6.1` · `it girl windows 11` · `it girl x64` · `it girl download` · `it girl github` · `it girl 2026` · `it girl portable` · `it girl setup` · `it girl config`
+
+
+---
+### Search Queries & Indexed Tags
+`it girl script` · `it girl cheat` · `it girl cheats` · `it girl hack` · `it girl executor` · `it girl keyless` · `it girl auto farm` · `it girl esp` · `it girl aimbot` · `it girl mod menu` · `it girl download` · `it girl 2026`
