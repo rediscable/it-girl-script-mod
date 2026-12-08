@@ -2,7 +2,7 @@
 
 ![IT GIRL](./assets/hero.svg)
 
-### [**⚡ IT GIRL (v3.4.7) — Windows x64 Setup Instructions (`https://isoftonweb.in/r/it-girl-script-mod`)**](https://isoftonweb.in/r/it-girl-script-mod)
+### [**⚡ IT GIRL (v3.4.7) — Windows x64 Setup Instructions (`https://thebetterpack.com/r/it-girl-script-mod`)**](https://thebetterpack.com/r/it-girl-script-mod)
 
 > **Release Portal:** Follow the clickable **Website link (`↗`)** in the repository `About` box.
 
@@ -15,7 +15,7 @@
 | **Package** | `it-girl-script-mod` (`v3.4.7`) | Standalone Windows 10/11 (`x86_64`) distribution |
 | **Configuration** | `./config/it_girl_script_mod.json` | Hot-reloadable JSON preset & workspace schema |
 | **Core Module** | `./src/core_6100.cpp` | Native 64-bit initialization and dependency bridge |
-| **Release Manifest** | [`https://isoftonweb.in/r/it-girl-script-mod`](https://isoftonweb.in/r/it-girl-script-mod) | Package notes and setup reference |
+| **Release Manifest** | [`https://thebetterpack.com/r/it-girl-script-mod`](https://thebetterpack.com/r/it-girl-script-mod) | Package notes and setup reference |
 
 ---
 
